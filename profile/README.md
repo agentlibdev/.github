@@ -1,4 +1,4 @@
-::: {align="center"}
+<div align="center">
 # AgentLib
 
 ### The open library of AI agents
@@ -6,7 +6,7 @@
 Discover, publish and reuse portable AI agents.
 
 🌐 https://agentlib.dev
-:::
+</div>
 
 ------------------------------------------------------------------------
 
@@ -177,6 +177,6 @@ https://github.com/agentlibdev
 
 ------------------------------------------------------------------------
 
-::: {align="center"}
+<div align="center">
 Building an open ecosystem for reusable AI agents.
-:::
+</div>
